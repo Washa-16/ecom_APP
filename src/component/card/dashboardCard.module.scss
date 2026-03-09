@@ -1,0 +1,17 @@
+.cardWidth {
+    width: 13rem;
+    border-radius: 20px !important;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    //border-radius: 8px;
+
+    .imgStyle {
+        height: 250px;
+        object-fit: contain;
+    }
+}
+
+.cardWidth:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transform: translateY(-4px);
+}

@@ -1,0 +1,12 @@
+export { default as loginImage } from "../assets/images/loginImage.svg";
+export { default as phoneIcon } from "../assets/icons/phoneIcon.svg";
+export { default as googleIcon } from "../assets/icons/google.svg";
+export { default as facebookIcon } from "../assets/icons/Facebook.svg";
+export { default as appleIcon } from "../assets/icons/apple.svg";
+export { default as emailIcon } from "../assets/icons/email.svg";
+export { default as passwordIcon } from "../assets/icons/padlock 1.svg";
+export { default as dashBoardDefaultImage } from "../assets/images/defaultImage.svg";
+export { default as starIcon } from "../assets/images/starRating.svg";
+export { default as cartIcon } from "../assets/icons/cartIcon.svg";
+export { default as profileIcon } from "../assets/icons/profileIcon.svg";
+export { default as personImage } from "../assets/icons/personProfile.avif";
